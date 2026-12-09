@@ -296,8 +296,8 @@
     <h1>Privacy Policy</h1>
     <p class="standfirst">ALSHAHEEN is a MetaTrader&nbsp;5 analysis and trading terminal for Windows. It runs on your own computer, and the developer receives none of your trading data. The only data a copy bought on Whop sends out is its licence check, described in section&nbsp;05.</p>
     <div class="stamp">
-      <span><b>Effective</b> 14 October 2026</span>
-      <span><b>Version</b> 1.0.4.0</span>
+      <span><b>Effective</b> 9 December 2026</span>
+      <span><b>Version</b> 1.0.5.0</span>
       <span><b>Publisher</b> ALSHAHEEN</span>
     </div>
   </header>
@@ -319,7 +319,7 @@
 
   <section>
     <h2><span class="num">01</span>Who this policy is from</h2>
-    <p>ALSHAHEEN (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is published and operated by an individual developer trading under that name. This policy covers the ALSHAHEEN desktop application, whether it came from the Microsoft Store or was bought on Whop (whop.com), and nothing else. Where the two copies differ, this policy says which one it means.</p>
+    <p>ALSHAHEEN (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is published and operated by an individual developer trading under that name. This policy covers the ALSHAHEEN desktop application, whether it came from the Microsoft Store or was bought on Whop (whop.com), and nothing else. Where the two copies differ, this policy says which one it means. <strong>At present ALSHAHEEN is sold on Whop only</strong>, and every copy &mdash; one installed as ALSHAHEEN&rsquo;s own Microsoft Store package included &mdash; makes the Whop licence check in section&nbsp;05.</p>
   </section>
 
   <section>
@@ -369,7 +369,7 @@
           <tr><th scope="row">powers_backup_&lt;date&gt;\</th><td>A copy of those settings, made each time you use &ldquo;Rebuild for this broker&rdquo;.</td></tr>
           <tr><th scope="row">broker_seen.json</th><td>The <strong>account number and trade server</strong> last attached, so the app can notice a change of broker.</td></tr>
           <tr><th scope="row">license_state.json</th><td>The time of the last successful subscription check, its result and the add-on&rsquo;s Store ID. See section&nbsp;05.</td></tr>
-          <tr><th scope="row">licence.json</th><td>Only in a copy bought on Whop. Your <strong>licence key</strong>, the code that identifies this computer (section&nbsp;05), the time of the last successful licence check, the membership status and paid-until date Whop reported, the reason if the key was refused, and the latest time the program has read from this computer&rsquo;s clock. It is kept so you do not have to type the key at every start, so the program can keep working for up to 24&nbsp;hours without internet after the last good check, and so that a clock moved back is noticed. The file is sealed &mdash; the program can tell when it has been edited, and an edited file buys no offline time &mdash; but it is not encrypted. See section&nbsp;05.</td></tr>
+          <tr><th scope="row">licence.json</th><td>In every copy that makes the Whop licence check &mdash; at present, every copy. Your <strong>licence key</strong>, the code that identifies this computer (section&nbsp;05), the time of the last successful licence check, the membership status and paid-until date Whop reported, the reason if the key was refused, and the latest time the program has read from this computer&rsquo;s clock. It is kept so you do not have to type the key at every start, so the program can keep working for up to 24&nbsp;hours without internet after the last good check, and so that a clock moved back is noticed. The file is sealed &mdash; the program can tell when it has been edited, and an edited file buys no offline time &mdash; but it is not encrypted. See section&nbsp;05.</td></tr>
           <tr><th scope="row">notice_accepted.json</th><td>The date and time you accepted the notice shown at first start.</td></tr>
         </tbody>
       </table>
@@ -384,7 +384,7 @@
       <span class="label">Stated plainly</span>
       <p>While the link to your broker is down, ALSHAHEEN checks every few seconds whether your own internet is working. It opens a plain TCP connection to <strong>8.8.8.8:53</strong> (Google Public DNS) and, only if that fails, to <strong>1.1.1.1:53</strong> (Cloudflare). No data is sent and no query is made &mdash; the connection is opened and closed. As with any internet connection, the operator of those addresses can see that your IP address contacted them.</p>
     </div>
-    <p>A copy from the Microsoft Store makes no other connection of its own: its subscription check in section&nbsp;05 is carried out by Windows. A copy bought on Whop makes one more: the licence check in section&nbsp;05, an encrypted HTTPS connection to the ALSHAHEEN licence server. The links to these terms and this policy open in your web browser, the Subscribe button opens the Microsoft Store app, and the <em>GET A KEY ON WHOP</em> button opens Whop&rsquo;s website in your browser, only when you click them. The connection to your broker is opened by the MetaTrader&nbsp;5 terminal, not by ALSHAHEEN, and is governed by your broker&rsquo;s and MetaQuotes&rsquo; own terms.</p>
+    <p>A copy from the Microsoft Store also has the subscription check in section&nbsp;05, which Windows carries out. Every copy makes one more connection: the Whop licence check in section&nbsp;05, an encrypted HTTPS connection to the ALSHAHEEN licence server. The links to these terms and this policy open in your web browser, the Subscribe button opens the Microsoft Store app, and the <em>GET A KEY ON WHOP</em> button opens Whop&rsquo;s website in your browser, only when you click them. The connection to your broker is opened by the MetaTrader&nbsp;5 terminal, not by ALSHAHEEN, and is governed by your broker&rsquo;s and MetaQuotes&rsquo; own terms.</p>
   </section>
 
   <section>
@@ -394,7 +394,7 @@
     <p>Through the Microsoft Store, ALSHAHEEN is sold as a monthly subscription. Microsoft handles the entire purchase. Through the standard <code>Windows.Services.Store</code> interface the app asks Windows whether this copy currently holds an active subscription and when it ends, and &mdash; if none is found &mdash; whether your Microsoft account has ever owned it. It asks once after each start and again when you press <em>Check again</em>.</p>
     <p>We never see, receive or store your name, payment card, billing address or Microsoft account. Purchases and refunds are covered by the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer" target="_blank">Microsoft Privacy Statement</a>.</p>
     <p>A successful answer is cached locally in <code>license_state.json</code>, so the app keeps working for up to 30&nbsp;days if the Store cannot be reached. That file holds the time of the last successful check, its result and the add-on&rsquo;s Store ID &mdash; nothing about you.</p>
-    <p>A copy from the Microsoft Store does not make the Whop licence check below. The program leaves it out only when it is running as ALSHAHEEN&rsquo;s own Microsoft Store package; any other copy asks for a licence key.</p>
+    <p>While ALSHAHEEN is sold on Whop only, a copy from the Microsoft Store makes the Whop licence check below as well: no copy is left out of it, ALSHAHEEN&rsquo;s own Microsoft Store package included, and every copy asks for a licence key.</p>
     <p><strong>A copy bought on Whop</strong></p>
     <p>On Whop (whop.com), ALSHAHEEN is sold as a monthly or yearly subscription. Each copy needs a licence key, which Whop gives you with your order, and the key is bound to one computer.</p>
     <div class="flagged">
@@ -421,7 +421,7 @@
       <li><strong>Microsoft.</strong> Distribution, payment and subscription management for a copy from the Microsoft Store.</li>
       <li><strong>Whop.</strong> For a copy bought on Whop: the sale, the payment and the subscription, under <a href="https://whop.com/privacy/" rel="noopener noreferrer" target="_blank">Whop&rsquo;s privacy policy</a>. The licence server asks Whop about your membership and stores the computer code with it there, and Whop passes us, as the seller, what its policy names: the confirmation of your purchase, your username, &ldquo;contact&rdquo; and certain account profile information (section&nbsp;05).</li>
       <li><strong>Google and Cloudflare.</strong> The reachability test described in section&nbsp;04, which shows them your IP address and nothing else.</li>
-      <li><strong>Cloudflare, as host of the licence server.</strong> For a copy bought on Whop, the licence check in section&nbsp;05 goes to a server Cloudflare hosts for us. Cloudflare ends the encrypted connection, so it handles the whole request &mdash; the licence key, the computer code, the application&rsquo;s name and version, your IP address and the headers &mdash; and Whop&rsquo;s reply about your membership (section&nbsp;05), and may keep its own records of them, under <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer" target="_blank">Cloudflare&rsquo;s privacy policy</a>.</li>
+      <li><strong>Cloudflare, as host of the licence server.</strong> The Whop licence check in section&nbsp;05 goes to a server Cloudflare hosts for us. Cloudflare ends the encrypted connection, so it handles the whole request &mdash; the licence key, the computer code, the application&rsquo;s name and version, your IP address and the headers &mdash; and Whop&rsquo;s reply about your membership (section&nbsp;05), and may keep its own records of them, under <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer" target="_blank">Cloudflare&rsquo;s privacy policy</a>.</li>
       <li><strong>Google Drive.</strong> The ZIP file of a copy bought on Whop, and of each new version, is downloaded from Google Drive. Google sees your IP address when you download it and, if you are signed in to Google in that browser, can tie the download to your Google account.</li>
       <li><strong>GitHub.</strong> These pages are hosted on GitHub Pages; GitHub sees your IP address when you open them.</li>
     </ul>
@@ -451,7 +451,7 @@
 
   <section>
     <h2><span class="num">11</span>Changes to this policy</h2>
-    <p>If this policy changes, the effective date at the top changes with it and the updated version is published at this address. Material changes will also be noted in the app&rsquo;s Store listing and, for copies bought on Whop, on ALSHAHEEN&rsquo;s product page on Whop.</p>
+    <p>If this policy changes, the effective date at the top changes with it and the updated version is published at this address. Material changes will also be noted on ALSHAHEEN&rsquo;s product page on Whop and, while the app is listed there, in its Microsoft Store listing.</p>
   </section>
 
   <section>

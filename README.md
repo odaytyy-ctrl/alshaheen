@@ -3,6 +3,8 @@
 Published documents for **ALSHAHEEN**, a MetaTrader 5 analysis and trading
 terminal for Windows, distributed through the Microsoft Store.
 
+**Website:** [alshaheen.pages.dev](https://alshaheen.pages.dev) - the product page, in seven languages.
+
 ## What is here
 
 | | |

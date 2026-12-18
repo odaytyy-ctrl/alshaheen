@@ -296,7 +296,7 @@
     <h1>Privacy Policy</h1>
     <p class="standfirst">ALSHAHEEN is a MetaTrader&nbsp;5 analysis and trading terminal for Windows. It runs on your own computer, and the developer receives none of your trading data. The only data a copy bought on Whop sends out is its licence check, described in section&nbsp;05.</p>
     <div class="stamp">
-      <span><b>Effective</b> 9 December 2026</span>
+      <span><b>Effective</b> 18 December 2026</span>
       <span><b>Version</b> 1.0.5.0</span>
       <span><b>Publisher</b> ALSHAHEEN</span>
     </div>
@@ -371,6 +371,18 @@
           <tr><th scope="row">license_state.json</th><td>The time of the last successful subscription check, its result and the add-on&rsquo;s Store ID. See section&nbsp;05.</td></tr>
           <tr><th scope="row">licence.json</th><td>In every copy that makes the Whop licence check &mdash; at present, every copy. Your <strong>licence key</strong>, the code that identifies this computer (section&nbsp;05), the time of the last successful licence check, the membership status and paid-until date Whop reported, the reason if the key was refused, and the latest time the program has read from this computer&rsquo;s clock. It is kept so you do not have to type the key at every start, so the program can keep working for up to 24&nbsp;hours without internet after the last good check, and so that a clock moved back is noticed. The file is sealed &mdash; the program can tell when it has been edited, and an edited file buys no offline time &mdash; but it is not encrypted. See section&nbsp;05.</td></tr>
           <tr><th scope="row">notice_accepted.json</th><td>The date and time you accepted the notice shown at first start.</td></tr>
+          <tr><th scope="row">news_bridge.json</th><td>Which MetaTrader&nbsp;5 terminals the calendar service was copied into: each terminal&rsquo;s folder and program path. Nothing about your account.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>In MetaTrader&nbsp;5&rsquo;s own folder</strong></p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">File</th><th scope="col">What it holds</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">MQL5\Services\ALSHAHEEN\ALSHAHEEN_CalendarBridge.ex5, MQL5\Files\ALSHAHEEN\calendar.csv</th><td>The calendar service, and the economic calendar it writes: events, their times and their figures. Nothing about you.</td></tr>
         </tbody>
       </table>
     </div>

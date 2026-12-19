@@ -1,7 +1,8 @@
 # ALSHAHEEN
 
 Published documents for **ALSHAHEEN**, a MetaTrader 5 analysis and trading
-terminal for Windows, sold on [Whop](https://whop.com/alshaheen/).
+terminal for Windows, sold on [Whop](https://whop.com/alshaheen/) and
+[itch.io](https://alshaheen.itch.io/). More global stores are coming soon.
 
 **Website:** [alshaheen.pages.dev](https://alshaheen.pages.dev) - the product page, in seven languages.
 
